@@ -1,0 +1,169 @@
+# ==================== IDE & Editor ====================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs (IntelliJ IDEA, Android Studio)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Keil MDK-ARM
+*.uvguix.*
+*.uvguix
+*.bak
+*.ddk
+*.plg
+*.map
+*.lnp
+*.axf
+*.htm
+*.sct
+*.build_log.htm
+DebugConfig/
+RTE/
+Listings/
+Objects/
+*.pyc
+*.lnp
+*.sct
+
+# IAR EWARM
+*.ewt
+*.dep
+settings/
+Debug/
+Release/
+
+# ==================== Build Output ====================
+
+# Binary files
+*.bin
+*.hex
+*.elf
+*.map
+*.list
+*.lss
+*.sym
+*.obj
+*.o
+*.a
+*.lib
+*.out
+
+# Keil output
+*.axf
+*.htm
+*.plg
+*.sct
+
+# ==================== PlatformIO ====================
+
+.pio/
+.pioenvs/
+.piolibdeps/
+.piopm
+platformio.ini.orig
+platformio.ini.bak
+
+# ==================== Android & Gradle ====================
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+*.iml
+.idea/
+local.properties
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# NDK
+obj/
+.externalNativeBuild/
+.cxx/
+
+# ==================== macOS ====================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ==================== Windows ====================
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ==================== Linux ====================
+
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==================== Logs & Temp ====================
+
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ==================== Version Control ====================
+
+.git/
+.gitattributes
+.gitkeep
+
+# ==================== Project Specific ====================
+
+# CMSIS (keep device configs, ignore generated)
+.cmsis/**/*.o
+.cmsis/**/*.d
+
+# Documentation (keep user docs, ignore generated)
+docs/_build/
+
+# Test coverage
+coverage/
+.coverage
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ==================== Optional: Keep important files ====================
+
+# Uncomment if you want to track APK files
+# !*.apk
+
+# Uncomment if you want to track binary outputs
+# !*.hex
+# !*.bin
